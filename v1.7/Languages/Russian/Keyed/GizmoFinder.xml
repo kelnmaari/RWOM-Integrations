@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>Эти настройки требуют Gizmo Finder с совместимым механизмом поиска.</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>Выберите подписи кнопок заклинаний RWoM и дополнительные названия для поиска в Gizmo Finder.</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>Подписи кнопок заклинаний</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>Исходное название кнопки</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>Название заклинания</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>Название + внутреннее имя</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>Дополнительно искать по названию заклинания</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>Дополнительно искать по внутреннему имени</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>Отображаемое и исходное названия кнопок остаются доступными для поиска. Настройки действуют только на существующие кнопки заклинаний RWoM и не выдают новые способности.</RWOMI_FinderSearchNote>
+</LanguageData>

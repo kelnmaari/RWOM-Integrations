@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>These options require Gizmo Finder with a compatible search interface.</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>Choose how RWoM spell buttons are named and which additional names Gizmo Finder can search.</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>Spell button names</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>Original button name</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>Spell name</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>Spell name + internal ID</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>Also search by spell name</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>Also search by internal ID</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>The displayed and original button names remain searchable. These options only affect existing RWoM spell buttons; they do not grant abilities.</RWOMI_FinderSearchNote>
+</LanguageData>

@@ -4,6 +4,8 @@ This directory is an independent RimWorld 1.7 mod, not another load folder of th
 
 ## Current contents
 
+- Gizmo Finder: optional RWoM spell-name and internal-ID search aliases. Settings under **RWoM Integrations → Gizmo Finder** independently control additional search names and button captions (original, spell name, or spell name + ID). Defaults preserve captions and enable both aliases. Existing and displayed captions remain searchable. Changes apply immediately and settings persist across restarts; no spells are granted or removed. Only RWoM `Command_PawnAbility` buttons are adapted. Without a compatible Gizmo Finder search interface the adapter stays inactive. This does not claim to fix the unresolved report of missing learned spells or compact-grid clipping.
+
 - MedPod: excludes Arcane Weakness from treatment, when the original MedPod name gate matches.
 - Hellsing ARMS Ultimate: retains the original holy/decay damage integrations and original name gate.
 - Kure: connects the stamina-potion addiction to its chemical need when the relevant definitions exist and no link is already present. A fixed Kure version remains authoritative. Chef's three local support carriers (food, coffee and spice) can apply effects beneath thick roofs; their overhead flight and ordinary target/interception checks are retained. This does not change Satiated into a food-bar refill: it slows hunger loss.
