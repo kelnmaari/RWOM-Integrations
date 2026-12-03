@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Ammo_762x51mmNATO_FMJ"]/tradeTags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Ammo_762x51mmNATO_FMJ"]/tradeTags</xpath>
+      <value><li>TM_GuildRifleAmmo</li></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Ammo_762x51mmNATO_FMJ"]</xpath>
+      <value>
+        <tradeTags><li>TM_GuildRifleAmmo</li></tradeTags>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="TM_AssassinGuild_Caravan" or defName="TM_AssassinGuild_Base"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_Tag">
+        <tradeTag>TM_GuildRifleAmmo</tradeTag>
+        <countRange>25~50</countRange>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -141,10 +141,20 @@ namespace TorannMagic
             }
             try
             {
-                mpSharedCrossRefsRegister.Invoke(null, new object[] { obj });
+                object target = null;
+                if (!mpSharedCrossRefsRegister.IsStatic)
+                {
+                    target = mpSharedCrossRefsGetter?.Invoke(null, null);
+                    if (target == null)
+                    {
+                        return;
+                    }
+                }
+                mpSharedCrossRefsRegister.Invoke(target, new object[] { obj });
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                Log.WarningOnce("[TMPCompat] SharedCrossRefs.RegisterLoaded failed: " + ex.Message, 84729104);
             }
         }
 
@@ -174,17 +184,24 @@ namespace TorannMagic
         private static void PatchJobVerbRegistration()
         {
             InitSharedCrossRefsHook();
-            if (mpSharedCrossRefsRegister == null)
+            if (mpSharedCrossRefsRegister == null || (!mpSharedCrossRefsRegister.IsStatic && mpSharedCrossRefsGetter == null))
             {
                 return;
             }
-            var harmony = new Harmony("rimworld.torann.tmagic");
+            var tryTakeOrderedJob = AccessTools.Method(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.TryTakeOrderedJob));
+            var initVerb = AccessTools.Method(AccessTools.TypeByName("AbilityUser.PawnAbility"), "InitVerb");
+            if (tryTakeOrderedJob == null || initVerb == null)
+            {
+                Log.Warning("[TMPCompat] Required job/verb methods not found; verb sync hook disabled.");
+                return;
+            }
+            var harmony = new Harmony("huginn.rwom.integrations.multiplayer");
             // MUST be a prefix: registration has to happen before MP's DoSync serializes
             // the job — as a postfix it ran after the sync and the verb reference went
             // out unresolved.
-            harmony.Patch(AccessTools.Method(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.TryTakeOrderedJob)),
+            harmony.Patch(tryTakeOrderedJob,
                 prefix: new HarmonyMethod(typeof(TMPCompatAdapter), nameof(TryTakeOrderedJob_VerbRegister_Prefix)));
-            harmony.Patch(AccessTools.Method(AccessTools.TypeByName("AbilityUser.PawnAbility"), "InitVerb"),
+            harmony.Patch(initVerb,
                 postfix: new HarmonyMethod(typeof(TMPCompatAdapter), nameof(InitVerb_Register_Postfix)));
         }
 
@@ -349,11 +366,15 @@ namespace TorannMagic
                 }
                 int powerIndex = sync.Read<int>();
                 Pawn pawn = sync.Read<Pawn>();
-                var comps = pawn.GetCompAbilityUsers().ToList();
-                if (compIndex < comps.Count)
+                if (pawn == null || powerIndex < 0)
                 {
-                    var powers = comps[compIndex].AbilityData.AllPowers;
-                    if (powerIndex < powers.Count)
+                    return;
+                }
+                var comps = pawn.GetCompAbilityUsers().ToList();
+                if (compIndex >= 0 && compIndex < comps.Count)
+                {
+                    var powers = comps[compIndex]?.AbilityData?.AllPowers;
+                    if (powers != null && powerIndex < powers.Count)
                     {
                         ability = powers[powerIndex];
                     }
@@ -394,6 +415,12 @@ namespace TorannMagic
 
             MP.RegisterSyncMethod(typeof(TM_Action), nameof(TM_Action.RemoveSymbiosisCommand));
             MP.RegisterSyncMethod(typeof(TM_Action), nameof(TM_Action.PromoteWanderer));
+            MP.RegisterSyncMethod(typeof(ClassProgression.PlayerClassConversion), nameof(ClassProgression.PlayerClassConversion.Confirm));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.BuyAttribute));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.BuySkill));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.RequestRespec));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.CancelRespec));
+            MP.RegisterSyncMethod(typeof(ClassProgression.SpiritPsyfocusRecovery), nameof(ClassProgression.SpiritPsyfocusRecovery.TryUse));
         }
 
         #endregion
