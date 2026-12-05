@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
@@ -18,17 +20,23 @@ namespace TorannMagic.Integrations
             if (!ModsConfig.IsActive("lazyfridaystudio.uirethemed.colonistcard")) return;
             var glance = AccessTools.Method("UIRethemed.ColonistCard.Glance:DrawSkill",
                 new[] { typeof(Rect), typeof(SkillRecord), typeof(float) });
-            var skillRow = AccessTools.Method("UIRethemed.Core.SkillRow:Draw");
+            var skillRowType = AccessTools.TypeByName("UIRethemed.Core.SkillRow");
+            var skillRows = skillRowType == null
+                ? new List<MethodInfo>()
+                : AccessTools.GetDeclaredMethods(skillRowType)
+                    .Where(m => m.Name == "Draw" && m.GetParameters().Any(p => p.ParameterType == typeof(SkillRecord)))
+                    .ToList();
             var hover = AccessTools.Method("UIRethemed.Core.SkillCard:Region",
                 new[] { typeof(Rect), typeof(int), typeof(SkillRecord), typeof(string) });
-            if (glance == null || skillRow == null || hover == null)
+            if (glance == null || skillRows.Count == 0 || hover == null)
             {
                 Log.Warning("[RWoM Integrations] The UI Rethemed Colonist Card skill rows have changed.");
                 return;
             }
 
             harmony.Patch(glance, prefix: Hook(nameof(BeginRow)), finalizer: Hook(nameof(EndRow)));
-            harmony.Patch(skillRow, transpiler: Hook(nameof(Transpiler)));
+            foreach (var skillRow in skillRows)
+                harmony.Patch(skillRow, transpiler: Hook(nameof(Transpiler)));
             harmony.Patch(hover, prefix: Hook(nameof(AddHint)));
         }
 

@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.21</modVersion>
+  <modVersion>1.7.2.22</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -46,6 +46,7 @@
          first. -->
     <li>void.charactereditor</li>
     <li>astryl.ModernCC</li>
+    <li>MRK.spellbook</li>
     <li>tanyavonhart.kindred</li>
     <li>neko.discordpresence</li>
     <li>Evyatar108.DistinctNeedBars</li>

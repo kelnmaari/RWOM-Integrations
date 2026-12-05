@@ -82,6 +82,20 @@ namespace TorannMagic.Integrations.ModernCCCompat
             foreach (var entry in TM_ClassGroups.MightEntriesField)
                 TryAdd(entry.trait, false, true);
 
+            if (TM_ClassUtility.CustomClasses != null)
+            {
+                foreach (var cls in TM_ClassUtility.CustomClasses)
+                {
+                    if (cls?.classTrait == null || cls.isAdvancedClass) continue;
+                    if (!cls.isMage && !cls.isFighter) continue;
+                    if (!seen.Add(cls.classTrait.defName)) continue;
+                    var deg = cls.classTrait.degreeDatas?.FirstOrDefault(d => d.degree == cls.traitDegree)
+                        ?? cls.classTrait.degreeDatas?.FirstOrDefault();
+                    string label = (deg?.label ?? cls.classTrait.label ?? cls.classTrait.defName).CapitalizeFirst();
+                    list.Add(new ClassOption(cls.classTrait, deg?.degree ?? cls.traitDegree, label, cls.isMage, cls.isFighter));
+                }
+            }
+
             cachedOptions = list.OrderByDescending(o => o.IsVocation)
                 .ThenBy(o => o.Label, StringComparer.CurrentCultureIgnoreCase)
                 .ToList();
@@ -211,6 +225,17 @@ namespace TorannMagic.Integrations.ModernCCCompat
                     var opt = filtered[i];
                     var row = new Rect(0f, i * rowH, view.width, rowH - 2f);
                     bool active = pawn.story.traits.HasTrait(opt.Trait);
+                    if (!active && !opt.IsVocation && ClassIdentity.TryGetState(pawn, out var betaState))
+                    {
+                        string pid = DefDatabase<ClassDisciplineDef>.AllDefsListForReading
+                            .FirstOrDefault(p => p.legacyTrait == opt.Trait)?.profileId
+                            ?? CustomClassProgression.ProfileForTrait(opt.Trait)?.profileId;
+                        if (pid == null && TM_ClassGroups.MightEntriesField.Any(e => e.trait == opt.Trait.defName))
+                            pid = opt.Trait.defName == "Bladedancer" ? "rwom.bladedancer"
+                                : opt.Trait.defName == "TM_Wayfarer" ? "rwom.wanderer"
+                                : "rwom." + opt.Trait.defName.Replace("TM_", "").ToLowerInvariant();
+                        active = pid != null && betaState.Find(pid) != null;
+                    }
                     bool blocked = hasAllergy && opt.IsMagic;
 
                     MCEStyle.DrawRowBox(row);
