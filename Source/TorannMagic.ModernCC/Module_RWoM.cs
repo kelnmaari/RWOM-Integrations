@@ -283,10 +283,18 @@ namespace TorannMagic.Integrations.ModernCCCompat
             var before = EditorClassChange.Capture(pawn);
             try
             {
-                // Remove existing RWoM class traits to avoid conflicting trait pileup
+                // Remove existing RWoM class traits unless they belong to a pure opposite domain under multiclass.
                 var existing = pawn.story.traits.allTraits.Where(EditorClassChange.IsClass).ToList();
-                foreach (var t in existing) pawn.story.traits.RemoveTrait(t);
-                pawn.story.traits.GainTrait(new Trait(opt.Trait, opt.Degree, false));
+                bool keepCrossDomain = !opt.IsVocation && MulticlassSystem.MaxClassesAllowed >= 2;
+                foreach (var t in existing)
+                {
+                    if (keepCrossDomain && !t.def.defName.StartsWith("TM_Vocation", StringComparison.Ordinal)
+                        && EditorClassChange.CanCoexistWith(t.def, opt.Trait))
+                        continue;
+                    pawn.story.traits.RemoveTrait(t);
+                }
+                if (!pawn.story.traits.HasTrait(opt.Trait))
+                    pawn.story.traits.GainTrait(new Trait(opt.Trait, opt.Degree, false));
 
                 if (!EditorClassChange.Apply(pawn, before, out var reason))
                 {
