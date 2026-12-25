@@ -41,6 +41,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(ColonistBarClassIconsCompat), () => ColonistBarClassIconsCompat.Install(harmony));
             TryInstall(nameof(NmsRaidersBewareAdapter), () => NmsRaidersBewareAdapter.Install(harmony));
             TryInstall(nameof(OneWithDeathAdapter), OneWithDeathAdapter.Install);
+            TryInstall(nameof(VanillaSkillsExpandedAdapter), () => VanillaSkillsExpandedAdapter.Install(harmony));
         }
 
         private static void TryInstall(string name, Action install)
