@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <!--
+    Compatibility with NMS Raiders Beware: Wall-walks & Embrasures (nms.raidersbeware.defences).
+    AlertMod_Platform uses passability=Standable, fillPercent=0, isEdifice=false, linkFlags=Custom7
+    (no isWall / holdsRoof) so pawns can walk and build on top, while still acting as a solid wall
+    on the ground. Shuttered embrasures dynamically sync with Building_ShutteredEmbrasure.IsOpen
+    via NmsRaidersBewareAdapter.
+  -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>nms.raidersbeware.defences</li>
+      <li>NMS Raiders Beware: Wall-walks &amp; Embrasures</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Solid walkable wall-walk barrier (uses material permeability: stone 0.035, wood 0.24, metal 0.03, plasteel/uranium 0.00) -->
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="AlertMod_Platform"]</xpath>
+          <value>
+            <li Class="TorannMagic.AetherFlow.AetherPermeabilityExtension">
+              <treatAsWall>true</treatAsWall>
+            </li>
+          </value>
+        </li>
+
+        <!-- Embrasures (in walls and cut into wall-walks); shuttered variants also check IsOpen dynamically in code -->
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[
+            defName="AlertMod_Embrasure" or
+            defName="AlertMod_ShutteredEmbrasure" or
+            defName="AlertMod_PlatformEmbrasure" or
+            defName="AlertMod_PlatformShutteredEmbrasure"
+          ]</xpath>
+          <value>
+            <li Class="TorannMagic.AetherFlow.AetherPermeabilityExtension">
+              <isEmbrasure>true</isEmbrasure>
+            </li>
+          </value>
+        </li>
+
+        <!-- Elevated bridges, stairs, ladders, and build-overlay upgrade markers must not block ground aether flow -->
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[
+            defName="AlertMod_Bridge" or
+            defName="AlertMod_Stairs" or
+            defName="AlertMod_Ladder" or
+            defName="AlertMod_CutEmbrasure" or
+            defName="AlertMod_CutShutteredEmbrasure" or
+            defName="AlertMod_PlatformOnWall"
+          ]</xpath>
+          <value>
+            <li Class="TorannMagic.AetherFlow.AetherPermeabilityExtension">
+              <ignoreForAetherFlow>true</ignoreForAetherFlow>
+            </li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
