@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golems: Rules of Engagement pace (move speed explanation) -->
+  <RWOMI_GolemPaceLagging>ゴーレムの追いつきを待機中: 最大 {0} セル/秒</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>ゴーレムを先行させている: 最大 {0} セル/秒</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>ゴーレムと歩調を合わせている: 最大 {0} セル/秒</RWOMI_GolemPaceKeep>
+</LanguageData>

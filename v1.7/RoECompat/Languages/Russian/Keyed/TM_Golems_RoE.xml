@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Големы RoM: темп отряда по Правилам ведения боя (пояснение скорости движения) -->
+  <RWOMI_GolemPaceLagging>Ожидание отстающих големов: макс. {0} кл/с</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>Пропуск големов вперёд: макс. {0} кл/с</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>Поддержание темпа с големами: макс. {0} кл/с</RWOMI_GolemPaceKeep>
+</LanguageData>

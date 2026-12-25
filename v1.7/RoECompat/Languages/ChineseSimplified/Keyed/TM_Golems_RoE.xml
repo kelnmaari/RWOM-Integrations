@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golems: Rules of Engagement pace (move speed explanation) -->
+  <RWOMI_GolemPaceLagging>等待魔像跟上：最高 {0} 格/秒</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>让魔像率先前行：最高 {0} 格/秒</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>与魔像保持同步：最高 {0} 格/秒</RWOMI_GolemPaceKeep>
+</LanguageData>

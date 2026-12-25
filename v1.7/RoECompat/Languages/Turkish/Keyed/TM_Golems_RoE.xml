@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golem'leri: Angajman Kuralları hız ayarı (hareket hızı açıklaması) -->
+  <RWOMI_GolemPaceLagging>Golemlerin yetişmesi bekleniyor: maks. {0} k/sn</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>Golemlerin öne geçmesine izin veriliyor: maks. {0} k/sn</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>Golemlerle aynı hızda ilerleniyor: maks. {0} k/sn</RWOMI_GolemPaceKeep>
+</LanguageData>

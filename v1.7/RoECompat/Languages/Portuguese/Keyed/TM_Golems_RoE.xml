@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golems: Rules of Engagement pace (move speed explanation) -->
+  <RWOMI_GolemPaceLagging>À espera que os golens alcancem: máx. {0} c/s</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>A deixar os golens liderar: máx. {0} c/s</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>A acompanhar o ritmo dos golens: máx. {0} c/s</RWOMI_GolemPaceKeep>
+</LanguageData>

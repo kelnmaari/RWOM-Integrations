@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golems: Rules of Engagement pace (move speed explanation) -->
+  <RWOMI_GolemPaceLagging>Очікування, поки големи наздоженуть: макс. {0} кл/с</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>Пропуск големів уперед: макс. {0} кл/с</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>Підтримання темпу големів: макс. {0} кл/с</RWOMI_GolemPaceKeep>
+</LanguageData>
