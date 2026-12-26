@@ -28,5 +28,6 @@
     <li IfModActive="det.epochsgolems">v1.7/EpochsGolemsCompat</li>
     <li IfModActive="avilmask.MicroDesignations">v1.7/MicroDesignationsCompat</li>
     <li IfModActive="frozensnowfox.complexjobs">v1.7/ComplexJobsCompat</li>
+    <li IfModActive="explo.agriculture">v1.7/ImmersiveFarmingCompat</li>
   </v1.7>
 </loadFolders>
