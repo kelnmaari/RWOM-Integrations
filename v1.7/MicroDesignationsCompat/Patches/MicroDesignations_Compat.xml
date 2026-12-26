@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Micro Designations cannot run Magic Circle rituals through JobDefOf.DoBill
+       because they require JobDriver_DoMagicBill and mage-list coordination.
+       Ignoring TM_CreateSkeletonMR also prevents dead DesignationDefs and dead
+       CompProperties_ApplicableDesignation entries on humanlike corpses. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TorannMagic.MagicRecipeDef[defName="TM_CreateSkeletonMR"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/TorannMagic.MagicRecipeDef[defName="TM_CreateSkeletonMR"]/modExtensions</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/TorannMagic.MagicRecipeDef[defName="TM_CreateSkeletonMR"]/modExtensions</xpath>
+        <value>
+          <li Class="MicroDesignations.DefExtention">
+            <Ignore>True</Ignore>
+          </li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/TorannMagic.MagicRecipeDef[defName="TM_CreateSkeletonMR"]</xpath>
+        <value>
+          <modExtensions>
+            <li Class="MicroDesignations.DefExtention">
+              <Ignore>True</Ignore>
+            </li>
+          </modExtensions>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+
+  <!-- Register only by defName (never by generic Verse.RecipeWorker) so
+       ArcaneForge_ChunkToMagicyte uses standard DoBill cleanly without
+       affecting any other mod's WorkGiver_DoBill subclasses. Runtime mana,
+       spirit, and skill checks are enforced by MicroDesignationsAdapter. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="ArcaneForge_ChunkToMagicyte"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/MicroDesignations.RecipeJobDef[defName="ArcaneForge_ChunkToMagicyte"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs</xpath>
+        <value>
+          <MicroDesignations.RecipeJobDef>
+            <defName>ArcaneForge_ChunkToMagicyte</defName>
+            <jobName>DoBill</jobName>
+          </MicroDesignations.RecipeJobDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

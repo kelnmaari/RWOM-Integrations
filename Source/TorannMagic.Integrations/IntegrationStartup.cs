@@ -42,6 +42,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(NmsRaidersBewareAdapter), () => NmsRaidersBewareAdapter.Install(harmony));
             TryInstall(nameof(OneWithDeathAdapter), OneWithDeathAdapter.Install);
             TryInstall(nameof(VanillaSkillsExpandedAdapter), () => VanillaSkillsExpandedAdapter.Install(harmony));
+            TryInstall(nameof(MicroDesignationsAdapter), () => MicroDesignationsAdapter.Install(harmony));
         }
 
         private static void TryInstall(string name, Action install)
