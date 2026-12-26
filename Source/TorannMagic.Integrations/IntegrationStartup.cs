@@ -43,6 +43,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(OneWithDeathAdapter), OneWithDeathAdapter.Install);
             TryInstall(nameof(VanillaSkillsExpandedAdapter), () => VanillaSkillsExpandedAdapter.Install(harmony));
             TryInstall(nameof(MicroDesignationsAdapter), () => MicroDesignationsAdapter.Install(harmony));
+            TryInstall(nameof(BenchDiagnosticsIntegration), BenchDiagnosticsIntegration.Install);
         }
 
         private static void TryInstall(string name, Action install)
