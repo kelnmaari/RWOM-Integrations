@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- [FSF] Complex Jobs splits non-surgical patient/prisoner feeding and care into FSFNurse.
+       Grant Silk Golems FSFNurse (no tending/surgery) so they keep feeding incapacitated prisoners. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/WorkTypeDef[defName="FSFNurse"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/TorannMagic.TMDefs.TM_GolemDef[defName="TM_Golem_Silk"]/golemWorkTypes</xpath>
+      <value>
+        <li>
+          <workTypeDef>FSFNurse</workTypeDef>
+          <priority>1</priority>
+          <golemUpgradeDef>TM_Golem_SilkSkills</golemUpgradeDef>
+          <requiresUpgrade>false</requiresUpgrade>
+          <upgradedSkill>Social</upgradedSkill>
+          <initialSkillLevel>7</initialSkillLevel>
+          <skillBonusPerUpgrade>1</skillBonusPerUpgrade>
+        </li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

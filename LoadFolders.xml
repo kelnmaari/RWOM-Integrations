@@ -27,5 +27,6 @@
     <li IfModActive="Sierra.RF.HouseDoyle">v1.7/RimFantasyHouseDoyleCompat</li>
     <li IfModActive="det.epochsgolems">v1.7/EpochsGolemsCompat</li>
     <li IfModActive="avilmask.MicroDesignations">v1.7/MicroDesignationsCompat</li>
+    <li IfModActive="frozensnowfox.complexjobs">v1.7/ComplexJobsCompat</li>
   </v1.7>
 </loadFolders>
