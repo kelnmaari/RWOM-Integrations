@@ -31,17 +31,23 @@ namespace TorannMagic.Integrations
         private static PropertyInfo layerCellLayerIdProp;
         private static PropertyInfo layerCellXProp;
         private static PropertyInfo layerCellZProp;
+        private static Func<Map> getQueryGeometryCurrentMap;
+        private static Action<Map> setQueryGeometryCurrentMap;
+        private static Func<Map, object> getLayerMapCompFor;
 
         public static bool IsInstalled { get; private set; }
+        public static bool MagicBillScopeInstalled { get; private set; }
 
         public static void Install(Harmony harmony)
         {
             if (harmony == null)
                 return;
 
+            Type layerMapCompType = AccessTools.TypeByName("RimLayers.Core.LayerMapComponent");
+            InstallMagicBillQueryScope(harmony, layerMapCompType);
+
             Type shotProfilesType = AccessTools.TypeByName("RimLayers.Combat.ShotProfiles");
             Type shotSceneType = AccessTools.TypeByName("RimLayers.Combat.LayerShotScene");
-            Type layerMapCompType = AccessTools.TypeByName("RimLayers.Core.LayerMapComponent");
             Type layerCellType = AccessTools.TypeByName("RimLayers.Layout.LayerCell");
             if (shotProfilesType == null || shotSceneType == null || layerMapCompType == null || layerCellType == null)
                 return;
@@ -84,6 +90,65 @@ namespace TorannMagic.Integrations
                     postfix: new HarmonyMethod(typeof(RimLayersAdapter), nameof(LayerShotScene_Solid_Postfix)));
                 IsInstalled = true;
             }
+        }
+
+        private static void InstallMagicBillQueryScope(Harmony harmony, Type layerMapCompType)
+        {
+            if (layerMapCompType == null)
+                return;
+
+            Type queryGeometryType = AccessTools.TypeByName("RimLayers.Work.QueryGeometry");
+            Type magicBillType = AccessTools.TypeByName("TorannMagic.WorkGiver_DoMagicBill");
+            if (queryGeometryType == null || magicBillType == null)
+                return;
+
+            PropertyInfo currentMapProp = AccessTools.Property(queryGeometryType, "CurrentMap");
+            MethodInfo forMethod = AccessTools.Method(layerMapCompType, "For", new[] { typeof(Map) });
+            MethodInfo jobOnThingMethod = AccessTools.Method(magicBillType, "JobOnThing", new[] { typeof(Pawn), typeof(Thing), typeof(bool) });
+            MethodInfo getMethod = currentMapProp?.GetGetMethod(true);
+            MethodInfo setMethod = currentMapProp?.GetSetMethod(true);
+            if (getMethod == null || setMethod == null || forMethod == null || jobOnThingMethod == null)
+                return;
+
+            try
+            {
+                getQueryGeometryCurrentMap = (Func<Map>)Delegate.CreateDelegate(typeof(Func<Map>), getMethod);
+                setQueryGeometryCurrentMap = (Action<Map>)Delegate.CreateDelegate(typeof(Action<Map>), setMethod);
+                getLayerMapCompFor = (Func<Map, object>)Delegate.CreateDelegate(typeof(Func<Map, object>), forMethod);
+                harmony.Patch(
+                    jobOnThingMethod,
+                    prefix: new HarmonyMethod(typeof(RimLayersAdapter), nameof(MagicBill_JobOnThing_Prefix)),
+                    finalizer: new HarmonyMethod(typeof(RimLayersAdapter), nameof(MagicBill_JobOnThing_Finalizer)));
+                MagicBillScopeInstalled = true;
+            }
+            catch
+            {
+                getQueryGeometryCurrentMap = null;
+                setQueryGeometryCurrentMap = null;
+                getLayerMapCompFor = null;
+            }
+        }
+
+        public static Map ComputeScopedQueryMap(Map pawnMap, bool pawnSpawned, bool hasLayerMapComponent)
+        {
+            return pawnSpawned && pawnMap != null && hasLayerMapComponent ? pawnMap : null;
+        }
+
+        private static void MagicBill_JobOnThing_Prefix(Pawn pawn, out Map __state)
+        {
+            __state = getQueryGeometryCurrentMap?.Invoke();
+            if (setQueryGeometryCurrentMap == null)
+                return;
+
+            Map pawnMap = pawn?.Map;
+            bool hasLayerComp = pawn != null && pawn.Spawned && pawnMap != null && getLayerMapCompFor?.Invoke(pawnMap) != null;
+            setQueryGeometryCurrentMap(ComputeScopedQueryMap(pawnMap, pawn != null && pawn.Spawned, hasLayerComp));
+        }
+
+        private static Exception MagicBill_JobOnThing_Finalizer(Exception __exception, Map __state)
+        {
+            setQueryGeometryCurrentMap?.Invoke(__state);
+            return __exception;
         }
 
         public static bool IsEmbrasureLikeCoverWithoutExplicitExtension(Thing thing, Type explicitExtensionType = null)
