@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.48</modVersion>
+  <modVersion>1.7.2.49</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -70,7 +70,7 @@
 INTEGRATIONS
 Compatibility activates when the corresponding optional mod is installed.
 
-- Combat Extended: Engineer Weapon copies use CE ammunition and keep their own magazines across saves. Super Soldier firing skills, Sniper and Ranger techniques, projectile reflection, Odyssey shields, golem armor, and faction equipment use compatible CE mechanics. Tested on RimWorld 1.7 with Workshop item 3822862833. Requires the matching RWoM Content release.
+- Combat Extended: Engineer Weapon copies use CE ammunition and keep their own magazines across saves. Super Soldier firing skills, Sniper and Ranger techniques, projectile reflection, Odyssey shields, golem armor, and faction equipment use compatible CE mechanics. Tested on RimWorld 1.7 with official Combat Extended (Workshop item 2890901044, v17.8.0.0). Requires the matching RWoM Content release.
 - Character Editor: class trait changes immediately update RWoM, including before landing. With beta progression enabled, selecting Mage, Warrior or Warrior-Mage creates that base progression branch. Classic class changes reset progression. Beta changes within the same magic/might branch retain XP and level while resetting upgrades; switching branches starts from zero. A compact RWoM panel below traits shows the selected pawn's class, progression stage, levels and learned-skill count. Open the detailed grimoire editor from this panel to edit classes, progression, spells, upgrades and resources with per-pawn drafts and tooltips.
 - Super Soldier weapon compatibility: search ranged weapons by name, internal ID or mod; assign Auto, Disabled, Pistol, Rifle or Shotgun without editing XML. Preview specialization Power using the same formulas as live enhancement, with before/after values and rounding explanations. Custom attack mechanics may be unknown; no abilities or ranks are granted. Overrides persist when a weapon mod is temporarily absent. Multiplayer category edits are locked during a session; peers must configure matching settings before starting.
 - Gizmo Finder: optional spell-name/internal-ID search aliases and configurable button captions. This does not restore missing abilities or fix the external mod's compact-grid clipping.
