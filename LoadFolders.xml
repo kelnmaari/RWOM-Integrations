@@ -29,5 +29,7 @@
     <li IfModActive="avilmask.MicroDesignations">v1.7/MicroDesignationsCompat</li>
     <li IfModActive="frozensnowfox.complexjobs">v1.7/ComplexJobsCompat</li>
     <li IfModActive="explo.agriculture">v1.7/ImmersiveFarmingCompat</li>
+    <li IfModActive="cruesoe.ascension">v1.7/AscensionCompat</li>
+    <li IfModActive="cruesoe.research.organized">v1.7/ResearchOrganizedCompat</li>
   </v1.7>
 </loadFolders>

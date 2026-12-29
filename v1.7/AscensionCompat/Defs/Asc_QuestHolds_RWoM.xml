@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Ascension.Quests.QuestHoldDef MayRequire="cruesoe.ascension">
+    <defName>Asc_QuestHolds_RWoM</defName>
+    <holds>
+      <li>
+        <quest>TM_OpportunitySite_ArcaneBandits</quest>
+        <era>Medieval</era>
+      </li>
+    </holds>
+  </Ascension.Quests.QuestHoldDef>
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- TM_HollowGolemArtifactsRD is authored as Neolithic while requiring TM_ArcaneArtifacts (Medieval).
+       Under Ascension, Neolithic Mastery requires every Neolithic project while locking Medieval projects behind it,
+       which creates a hard softlock. Raise TM_HollowGolemArtifactsRD to Medieval to match its prerequisite. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="TM_HollowGolemArtifactsRD" and techLevel="Neolithic"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="TM_HollowGolemArtifactsRD"]/techLevel</xpath>
+      <value>
+        <techLevel>Medieval</techLevel>
+      </value>
+    </match>
+  </Operation>
+</Patch>

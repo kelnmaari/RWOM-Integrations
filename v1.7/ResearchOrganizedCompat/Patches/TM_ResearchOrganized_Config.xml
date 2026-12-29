@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Keep RWoM's dedicated Magic tab intact with auto-layout and per-project era colors.
+       Not added to uncombinedTabs so Combine All Tabs still merges it cleanly into Main by era block. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/preservedTabs</xpath>
+          <match Class="PatchOperationConditional">
+            <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/preservedTabs[li="TMagic"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+              <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/preservedTabs</xpath>
+              <value>
+                <li>TMagic</li>
+              </value>
+            </nomatch>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]</xpath>
+            <value>
+              <preservedTabs>
+                <li>TMagic</li>
+              </preservedTabs>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/tabOrder[li="TMagic"]</xpath>
+          <nomatch Class="PatchOperationConditional">
+            <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/tabOrder/li[text()="Anomaly"]</xpath>
+            <match Class="PatchOperationInsert">
+              <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/tabOrder/li[text()="Anomaly"]</xpath>
+              <value>
+                <li>TMagic</li>
+              </value>
+            </match>
+            <nomatch Class="PatchOperationConditional">
+              <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/tabOrder</xpath>
+              <match Class="PatchOperationAdd">
+                <xpath>Defs/ResearchOrganized.ResearchOrganizedConfig[defName="MainTechTreeConfig"]/tabOrder</xpath>
+                <value>
+                  <li>TMagic</li>
+                </value>
+              </match>
+            </nomatch>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Align TM_HollowGolemArtifactsRD with its Medieval prerequisite (TM_ArcaneArtifacts)
+       to avoid Research: Organized era-promotion warnings and unexpected cost changes. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="TM_HollowGolemArtifactsRD" and techLevel="Neolithic"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="TM_HollowGolemArtifactsRD"]/techLevel</xpath>
+      <value>
+        <techLevel>Medieval</techLevel>
+      </value>
+    </match>
+  </Operation>
+</Patch>
