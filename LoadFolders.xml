@@ -4,6 +4,7 @@
     <li>v1.7</li>
     <li IfModActive="ludeon.rimworld.royalty">v1.7/RoyaltyCompat</li>
     <li IfModActive="vanillaexpanded.gravship">v1.7/VGECompat</li>
+    <li IfModActive="kentington.saveourship2">v1.7/SOS2Compat</li>
     <li IfModActive="zetrith.multiplayer,rwmt.multiplayer">v1.7/MultiplayerCompat</li>
     <li IfModActive="Poupun.IsekaiDungeonsAddon">v1.7/IsekaiCompat</li>
     <li IfModActive="JellyCreative.IsekaiLeveling">v1.7/IsekaiLevelingCompat</li>
