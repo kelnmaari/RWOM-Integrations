@@ -91,9 +91,32 @@ namespace TorannMagic.SOS2
             if (pawn == null || map == null || !cell.IsValid || !cell.InBounds(map)) return;
             if (!SOS2Bootstrap.IsSOS2SpaceMap(map)) return;
 
+            bool evaProtected = false;
+            try
+            {
+                // Avoid calling CanSurviveVacuum directly because it references VehiclePawn from Vehicle Framework.
+                evaProtected = SaveOurShip2.AccessExtensions.DecompressionResistance(pawn) >= 1f
+                    && SaveOurShip2.AccessExtensions.HypoxiaResistance(pawn) >= 1f;
+            }
+            catch
+            {
+                evaProtected = false;
+            }
+
             // If OuterSpaceBiome does not set inVacuum=true, RWoM's base evaluator did not check SOS2 vacuum.
             bool vacuumChecked = ModsConfig.OdysseyActive && map.Biome?.inVacuum == true;
-            if (vacuumChecked) return;
+            if (vacuumChecked)
+            {
+                if (evaProtected && !__result.ShellExpiring && (__result.Hazards & TravelEnvironmentHazard.Vacuum) != 0)
+                {
+                    var cleared = __result.Hazards & ~TravelEnvironmentHazard.Vacuum;
+                    __result = new TravelEnvironmentResult(cleared, __result.ShellExpiring);
+                }
+                return;
+            }
+
+            if (evaProtected)
+                return;
 
             if (SOS2Bootstrap.IsNaturallyMagicVacuumImmune(pawn) || SOS2Bootstrap.IsProtectedByActiveEtherShell(pawn))
                 return;
