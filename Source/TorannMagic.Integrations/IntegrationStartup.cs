@@ -28,6 +28,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(CombatExtendedElementalShot), () => CombatExtendedElementalShot.Install(harmony));
             TryInstall(nameof(CombatExtendedBallisticTechniques), () => CombatExtendedBallisticTechniques.Install(harmony));
             TryInstall(nameof(CombatExtendedMagicWeapons), () => CombatExtendedMagicWeapons.Install(harmony));
+            TryInstall(nameof(CombatExtendedTreeOfKnowledgeBounds), () => CombatExtendedTreeOfKnowledgeBounds.Install(harmony));
             TryInstall(nameof(CombatExtendedGolemArmor), CombatExtendedGolemArmor.Install);
             TryInstall(nameof(CombatExtendedReflection), () => CombatExtendedReflection.Install(harmony));
             TryInstall(nameof(Golems.CombatExtended.CeGolemParry), () => Golems.CombatExtended.CeGolemParry.Install(harmony));
