@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>eter çiçeklenmesi</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>Zengin Eter dünyayı sarar, kalpleri sakinleştirir ve ilerlemeyi hızlandırır.</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>Eter çiçeklenmesi gezegeni sarıyor. Ley hatları hafifçe uğulduyor; tüm diyarlara huzur, refah ve hızlı keşif getiriyor.</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>Eter çiçeklenmesi sona erdi.</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>mana fırtınası</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>Dengesiz Eter dalgalanmaları ticareti ve ilerlemeyi bozar, komşulara sıçrayabilir.</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>Bir mana fırtınası {0} bölgesini vuruyor. Vahşi akıntılar huzursuzluk yaratıp gelişimi yavaşlatıyor ve yakında komşuları da etkileyebilir.</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>arkane atılım</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>Arkane teoride ani bir sıçrama bu fraksiyonu bir sonraki çağa yaklaştırır.</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0} bir arkane atılım gerçekleştirdi ve bir sonraki çağa doğru hızlandı.</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>

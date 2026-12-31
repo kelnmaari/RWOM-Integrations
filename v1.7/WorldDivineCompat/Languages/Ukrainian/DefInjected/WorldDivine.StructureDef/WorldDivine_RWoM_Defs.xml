@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>магіцитова копальня</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>Арканні рудокопи видобувають кристалічні жили з навколишніх скель і щомісяця надсилають у колонію сирий магіцит.</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>гай знань</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>Доглянуте святилище з Деревами знань. Щомісяця надсилає в колонію деревину знань.</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>арканне святилище</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>Рунний храм, що заспокоює мешканців, зміцнює оборону, прискорює дослідження й дає місцевим рекрутам 25% шанс пробудити клас RWoM.</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>вежа магів</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>Арканна цитадель, що готує бойових магів і чемпіонів. Посилює гарнізон, огляд, дослідження, міць королівства (+10%) і дає рекрутам 45% шанс пробудити клас RWoM (щонайменше 1 за оновлення).</TM_WD_MageTower.description>
+</LanguageData>

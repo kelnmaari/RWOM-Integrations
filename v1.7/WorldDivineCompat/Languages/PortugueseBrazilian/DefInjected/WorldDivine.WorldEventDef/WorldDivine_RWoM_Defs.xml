@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>floração etérea</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>Éter abundante banha o mundo, acalmando os corações e acelerando o progresso.</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>Uma floração etérea varre o planeta. As linhas ley vibram suavemente, trazendo calma, prosperidade e descobertas rápidas para todos os reinos.</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>A floração etérea se dissipa.</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>tempestade de mana</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>Surtos instáveis de Éter atrapalham o comércio e o progresso e podem se espalhar para vizinhos.</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>Uma tempestade de mana atinge {0}. Correntes selvagens geram agitação e atrasam o progresso, podendo atingir vizinhos em breve.</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>avanço arcano</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>Um salto súbito na teoria arcana aproxima esta facção da próxima era.</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0} alcança um avanço arcano e acelera o caminho para a próxima era.</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>

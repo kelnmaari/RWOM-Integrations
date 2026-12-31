@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.53</modVersion>
+  <modVersion>1.7.2.54</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -63,6 +63,7 @@
     <li>det.epochsgolems</li>
     <li>cruesoe.ascension</li>
     <li>cruesoe.research.organized</li>
+    <li>WorldDivine.Core</li>
   </loadAfter>
   <loadBefore>
     <li>kazenokizu.rimthreaded</li>
@@ -103,6 +104,7 @@ Activates automatically when the optional mod is installed.
 - Ascension: moves Hollow Artifacts and Arcane Bandits quest to Medieval (configurable, 9 languages).
 - Research: Organized: keeps Magic tab before Anomaly with era colors/auto-layout; aligns Hollow Artifacts to Medieval.
 - Ability AI: delegates colonist/NPC autocast, movement, summons and area spells (250 spell rules; right-click spell for menu).
+- Divine World: protects RWoM gear/ores/factions, unlocks magic research under era caps, adds arcane village structures/role/riches/events/secret bases, class recruits &amp; muster (9 languages).
 
 LEGACY HOOKS (not full 1.7 support)
 - Prison Labor: prisoner-work checks for sentinels.

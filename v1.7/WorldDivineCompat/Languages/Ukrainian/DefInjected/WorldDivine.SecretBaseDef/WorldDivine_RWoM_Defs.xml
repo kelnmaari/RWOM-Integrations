@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MageRuins.label>арканні руїни</TM_WD_MageRuins.label>
+  <TM_WD_MageRuins.description>Давня вежа із запасами сирого магіциту, деревини знань і забутою книгою класу під охороною ворогів.</TM_WD_MageRuins.description>
+  <TM_WD_LeylineVault.label>сховище лей-ліній</TM_WD_LeylineVault.label>
+  <TM_WD_LeylineVault.description>Запечатане сховище над вузлом лей-ліній: чисті кристали мани, магіцит, деревина знань і книга класу.</TM_WD_LeylineVault.description>
+  <TM_WD_DarkCovenCamp.label>анклав темного ковену</TM_WD_DarkCovenCamp.label>
+  <TM_WD_DarkCovenCamp.description>Відокремлений ковен, що утримує полоненого, некротичні кристали мани та викрадені арканні запаси.</TM_WD_DarkCovenCamp.description>
+</LanguageData>

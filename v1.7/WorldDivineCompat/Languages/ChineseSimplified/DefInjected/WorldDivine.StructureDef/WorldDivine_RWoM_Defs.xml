@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>魔石采石场</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>奥术矿工从周围岩层开采水晶矿脉，每月向殖民地运送原矿魔石。</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>知识林地</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>精心照料的知识之树圣林，每月向殖民地运送知识之木。</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>奥术圣殿</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>铭刻符文的神殿，可安抚民众、强化防御、加快研究，并让当地招募候选人有 25% 几率觉醒 RWoM 职业。</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>法师塔</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>训练战斗法师与勇士的奥术堡垒。提升守军、视野、研究与王国兵力（+10%），并让招募候选人有 45% 几率觉醒 RWoM 职业（每次刷新至少 1 名）。</TM_WD_MageTower.description>
+</LanguageData>

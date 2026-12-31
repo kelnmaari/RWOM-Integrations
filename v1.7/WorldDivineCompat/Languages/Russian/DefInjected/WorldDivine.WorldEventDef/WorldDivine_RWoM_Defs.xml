@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>расцвет эфира</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>Насыщенный Эфир окутывает мир, успокаивая сердца и ускоряя прогресс.</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>Над планетой проносится расцвет Эфира. Лей-линии мягко гудят, принося спокойствие, процветание и быстрый прогресс всем народам.</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>Расцвет эфира угасает.</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>шторм маны</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>Нестабильные всплески Эфира мешают торговле и развитию и могут перейти к соседям.</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>На {0} обрушился шторм маны. Дикие потоки сеют волнения и замедляют развитие, а вскоре могут задеть и соседей.</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>арканный прорыв</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>Резкий скачок в магической теории приближает фракцию к следующей эпохе.</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0} совершает арканный прорыв и стремительно приближается к следующей эпохе.</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>

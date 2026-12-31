@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>マジサイト採掘場</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>秘術の採掘者たちが周囲の岩脈から結晶を採掘し、毎月コロニーへ生マジサイトを送ります。</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>知識の林</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>大切に育てられた知識の樹の聖林。毎月コロニーへ知識の木材を送ります。</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>秘術の聖域</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>住民を鎮め、防衛を強化し、研究を加速するルーン神殿。募集候補者が 25% の確率で RWoM クラスに覚醒します。</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>魔導塔</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>戦闘魔導士と戦士を鍛える秘術の砦。守備隊・視界・研究・王国動員力（+10%）を強化し、募集候補者が 45% の確率で RWoM クラスに覚醒します（更新ごとに最低1名）。</TM_WD_MageTower.description>
+</LanguageData>

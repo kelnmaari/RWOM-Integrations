@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>TorannMagic.WorldDivine</AssemblyName>
+    <RootNamespace>TorannMagic.WorldDivine</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+    <LangVersion>latest</LangVersion>
+    <Optimize>true</Optimize>
+    <Deterministic>true</Deterministic>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <OutputPath>..\..\v1.7\WorldDivineCompat\Assemblies\</OutputPath>
+    <WorldDivineDir Condition="'$(WorldDivineDir)' == ''">C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/3866318824/1.7/Assemblies</WorldDivineDir>
+    <GameDir Condition="'$(GameDir)' == ''">C:/Program Files (x86)/Steam/steamapps/common/RimWorld</GameDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies</HarmonyDir>
+    <JecsDir Condition="'$(JecsDir)' == ''">C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/3312959701/1.7/Assemblies</JecsDir>
+    <ModAssemblyPath Condition="'$(ModAssemblyPath)' == ''">$(MSBuildThisFileDirectory)..\..\..\v1.7\Assemblies\TorannMagic.dll</ModAssemblyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="AbilityUser"><HintPath>$(JecsDir)/AbilityUser.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="TorannMagic"><HintPath>$(ModAssemblyPath)</HintPath><Private>false</Private></Reference>
+    <Reference Include="WorldDivine"><HintPath>$(WorldDivineDir)/WorldDivine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameDir)/UnityStubs.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

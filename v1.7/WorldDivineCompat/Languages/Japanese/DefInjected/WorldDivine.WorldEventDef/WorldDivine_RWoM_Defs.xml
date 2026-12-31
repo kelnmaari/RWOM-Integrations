@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>エーテルの開花</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>豊かなエーテルが世界を包み、心を落ち着かせ進歩を加速します。</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>エーテルの開花が惑星全体を包みます。霊脈が穏やかに響き、あらゆる民に平穏と繁栄、迅速な発見をもたらします。</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>エーテルの開花は静まりました。</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>マナの嵐</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>不安定なエーテルの嵐が交易と進歩を妨げ、隣国へも広がることがあります。</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>マナの嵐が{0}を襲っています。荒れ狂う魔流が不安を広げ発展を遅らせ、やがて隣地にも影響するかもしれません。</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>秘術の躍進</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>秘術理論の飛躍により、この勢力は次の時代へ近づきます。</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0}が秘術の躍進を遂げ、次の時代への歩みを速めました。</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>

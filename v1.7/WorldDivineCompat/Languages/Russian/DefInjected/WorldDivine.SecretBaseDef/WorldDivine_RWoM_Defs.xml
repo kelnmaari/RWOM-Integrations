@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MageRuins.label>арканные руины</TM_WD_MageRuins.label>
+  <TM_WD_MageRuins.description>Древняя башня с запасами сырого магицита, древесины знаний и забытой книгой класса под охраной врагов.</TM_WD_MageRuins.description>
+  <TM_WD_LeylineVault.label>хранилище лей-линий</TM_WD_LeylineVault.label>
+  <TM_WD_LeylineVault.description>Запечатанное хранилище над узлом лей-линий: чистые кристаллы маны, магицит, древесина знаний и книга класса.</TM_WD_LeylineVault.description>
+  <TM_WD_DarkCovenCamp.label>анклав тёмного ковена</TM_WD_DarkCovenCamp.label>
+  <TM_WD_DarkCovenCamp.description>Уединённый ковен, удерживающий пленника, некротические кристаллы маны и похищенные арканные припасы.</TM_WD_DarkCovenCamp.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>majisit ocağı</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>Arkane kazıcılar çevre kayalardan kristal damarları çıkarıp her ay koloniye ham majisit gönderir.</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>bilgi korusu</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>Özenle bakılan Bilgi Ağaçları korusu. Her ay koloniye bilgi odunu gönderir.</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>arkane tapınak</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>Halkı sakinleştiren, savunmayı güçlendiren, araştırmayı hızlandıran ve yerel acemilere %25 RWoM sınıfı uyandırma şansı veren rünlü tapınak.</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>büyücü kulesi</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>Savaş büyücüleri ve şampiyonlar eğiten arkane kale. Garnizonu, görüşü, araştırmayı, krallık seferberliğini (+%10) artırır ve acemilere %45 RWoM sınıfı uyandırma şansı verir (her yenilemede en az 1).</TM_WD_MageTower.description>
+</LanguageData>

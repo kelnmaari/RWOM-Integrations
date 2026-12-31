@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MageRuins.label>秘術の遺跡</TM_WD_MageRuins.label>
+  <TM_WD_MageRuins.description>敵に守られた古い塔。生マジサイト、知識の木材、失われたクラスの書が隠されています。</TM_WD_MageRuins.description>
+  <TM_WD_LeylineVault.label>霊脈の宝物庫</TM_WD_LeylineVault.label>
+  <TM_WD_LeylineVault.description>霊脈の結節点の上にある封印された宝物庫。純粋なマナ結晶、マジサイト、知識の木材、クラスの書が眠っています。</TM_WD_LeylineVault.description>
+  <TM_WD_DarkCovenCamp.label>闇の結社の拠点</TM_WD_DarkCovenCamp.label>
+  <TM_WD_DarkCovenCamp.description>捕虜、死霊のマナ結晶、盗まれた秘術の蓄えを抱える孤立した結社。</TM_WD_DarkCovenCamp.description>
+</LanguageData>

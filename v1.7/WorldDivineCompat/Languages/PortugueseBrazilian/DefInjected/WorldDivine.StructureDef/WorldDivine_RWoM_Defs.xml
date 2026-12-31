@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>pedreira de magicita</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>Escavadores arcanos extraem veios cristalinos das rochas e enviam magicita bruta para a colônia todo mês.</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>bosque do conhecimento</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>Um santuário cuidado de Árvores do Conhecimento. Envia madeira do conhecimento para a colônia todo mês.</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>santuário arcano</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>Um templo rúnico que acalma o povo, reforça a defesa, acelera a pesquisa e dá 25% de chance aos recrutas locais de despertar uma classe RWoM.</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>torre dos magos</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>Uma cidadela arcana que treina magos de batalha e campeões. Reforça a guarnição, visão, pesquisa, mobilização do reino (+10%) e dá 45% de chance aos recrutas de despertar uma classe RWoM (ao menos 1 por renovação).</TM_WD_MageTower.description>
+</LanguageData>

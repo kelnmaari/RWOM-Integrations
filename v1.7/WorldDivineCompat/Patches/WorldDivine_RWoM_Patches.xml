@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Exclude RWoM non-political summon/monster/undead factions from era evolution by default -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/WorldDivine.EvolutionTuningDef[defName="WD_Tuning"]/nonEvolvingByDefault</xpath>
+    <value>
+      <li>TM_SkeletalFaction</li>
+      <li>TM_ElementalFaction</li>
+      <li>TM_SummonedFaction</li>
+      <li>TM_DemonFaction</li>
+    </value>
+  </Operation>
+</Patch>

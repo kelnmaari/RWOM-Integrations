@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ==================== Village Structures (Districts & Buildings) ==================== -->
+  <WorldDivine.StructureDef>
+    <defName>TM_WD_MagicyteMine</defName>
+    <label>magicyte quarry</label>
+    <description>Arcane diggers harvest crystal seams from the surrounding rock, shipping Raw Magicyte to your colony every month.</description>
+    <district>true</district>
+    <land>Hills</land>
+    <iconPath>WorldDivine/UI/Mine</iconPath>
+    <silver>140</silver>
+    <days>6</days>
+    <jobs>4</jobs>
+    <wealth>0.04</wealth>
+    <bestWith>Hills</bestWith>
+    <post>TM_WD_LeylineShrine</post>
+    <outputs>
+      <li>
+        <thing>RawMagicyte</thing>
+        <perWorker>6</perWorker>
+      </li>
+    </outputs>
+    <order>4.2</order>
+  </WorldDivine.StructureDef>
+
+  <WorldDivine.StructureDef>
+    <defName>TM_WD_KnowledgeGrove</defName>
+    <label>grove of knowledge</label>
+    <description>A tended sanctuary of Trees of Knowledge. Ships Wood of Knowledge to your colony every month.</description>
+    <district>true</district>
+    <land>Fields</land>
+    <iconPath>WorldDivine/UI/Lumber</iconPath>
+    <silver>160</silver>
+    <days>7</days>
+    <jobs>4</jobs>
+    <wealth>0.03</wealth>
+    <bestWith>Fertility</bestWith>
+    <post>TM_WD_LeylineShrine</post>
+    <outputs>
+      <li>
+        <thing>TM_KnowledgeWood</thing>
+        <perWorker>5</perWorker>
+      </li>
+    </outputs>
+    <order>3.2</order>
+  </WorldDivine.StructureDef>
+
+  <WorldDivine.StructureDef>
+    <defName>TM_WD_ArcaneSanctum</defName>
+    <label>arcane sanctum</label>
+    <description>A runed temple that calms the populace, strengthens defenses, accelerates research, and gives local recruits a 25% chance to awaken a RWoM class.</description>
+    <iconPath>WorldDivine/UI/Shrine</iconPath>
+    <silver>220</silver>
+    <days>8</days>
+    <jobs>2</jobs>
+    <amenities>6</amenities>
+    <loyalty>0.08</loyalty>
+    <defense>0.35</defense>
+    <research>50</research>
+    <bestWith>Ruins</bestWith>
+    <post>TM_WD_LeylineShrine</post>
+    <order>20</order>
+  </WorldDivine.StructureDef>
+
+  <WorldDivine.StructureDef>
+    <defName>TM_WD_MageTower</defName>
+    <label>mage tower</label>
+    <description>An arcane citadel training battle-mages and martial champions. Boosts garrison, vision, research, kingdom muster (+10%), and gives local recruits a 45% chance to awaken a RWoM class (at least 1 per renewal).</description>
+    <iconPath>WorldDivine/UI/Watchtower</iconPath>
+    <minEra>Medieval</minEra>
+    <silver>320</silver>
+    <days>11</days>
+    <jobs>4</jobs>
+    <troops>0.8</troops>
+    <defense>0.45</defense>
+    <vision>8</vision>
+    <research>40</research>
+    <bestWith>Ruins</bestWith>
+    <post>WD_Fortress</post>
+    <order>21</order>
+  </WorldDivine.StructureDef>
+
+  <!-- ==================== Village Role ==================== -->
+  <WorldDivine.VillageRoleDef>
+    <defName>TM_WD_DesignationArcane</defName>
+    <label>arcane</label>
+    <description>Magicyte quarries, groves of knowledge, arcane sanctums, mage towers and academies yield 25% more, and the governor prefers them.</description>
+    <order>7</order>
+    <favored>
+      <li>TM_WD_MagicyteMine</li>
+      <li>TM_WD_KnowledgeGrove</li>
+      <li>TM_WD_ArcaneSanctum</li>
+      <li>TM_WD_MageTower</li>
+      <li>WD_VillageAcademy</li>
+    </favored>
+  </WorldDivine.VillageRoleDef>
+
+  <!-- ==================== Regional Post ==================== -->
+  <WorldDivine.PostDef>
+    <defName>TM_WD_LeylineShrine</defName>
+    <label>leyline shrine</label>
+    <description>An arcane focal point built over subtle currents. Speeds up research, faction pace and local wealth.</description>
+    <research>70</research>
+    <pace>0.04</pace>
+    <wealth>0.03</wealth>
+    <bestWith>Ruins</bestWith>
+    <balanced>0.9</balanced>
+    <growth>0.8</growth>
+    <guarding>0.4</guarding>
+    <calming>0.7</calming>
+  </WorldDivine.PostDef>
+
+  <!-- ==================== Regional Riches ==================== -->
+  <WorldDivine.RichesDef>
+    <defName>TM_WD_MagicyteVein</defName>
+    <label>magicyte vein</label>
+    <description>Deep crystal seams threaded through the rock. Arcane settlements here grow wealthier and advance faster.</description>
+    <source>Hills</source>
+    <order>5</order>
+    <share>0.10</share>
+    <minScore>0.25</minScore>
+    <paceBonus>0.04</paceBonus>
+    <wealthFactor>1.15</wealthFactor>
+  </WorldDivine.RichesDef>
+
+  <WorldDivine.RichesDef>
+    <defName>TM_WD_LeylineNexus</defName>
+    <label>leyline nexus</label>
+    <description>Ancient convergence of ambient Aether. Scholars and mages learn far faster in this region.</description>
+    <source>Ruins</source>
+    <order>6</order>
+    <share>0.08</share>
+    <minScore>0</minScore>
+    <paceBonus>0.09</paceBonus>
+    <wealthFactor>1.10</wealthFactor>
+  </WorldDivine.RichesDef>
+
+  <!-- ==================== World Events ==================== -->
+  <WorldDivine.WorldEventDef>
+    <defName>TM_WD_AetherBloom</defName>
+    <label>aether bloom</label>
+    <description>Rich ambient Aether washes across the world, calming hearts and accelerating progress.</description>
+    <letterText>An aether bloom sweeps across the planet. Leylines hum softly, bringing calm, prosperity and faster discovery to every realm.</letterText>
+    <endText>The aether bloom fades.</endText>
+    <planetWide>true</planetWide>
+    <good>true</good>
+    <commonality>0.45</commonality>
+    <days>30~50</days>
+    <unrest>-0.15</unrest>
+    <paceFactor>1.35</paceFactor>
+    <wealthFactor>1.15</wealthFactor>
+  </WorldDivine.WorldEventDef>
+
+  <WorldDivine.WorldEventDef>
+    <defName>TM_WD_ManaStorm</defName>
+    <label>mana storm</label>
+    <description>Unstable Aether surges disrupt trade and progress, and can spread to neighboring realms.</description>
+    <letterText>A mana storm lashes {0}. Wild arcane currents sow unrest and slow progress, and neighboring lands may soon feel its wake.</letterText>
+    <commonality>0.55</commonality>
+    <days>20~40</days>
+    <unrest>0.55</unrest>
+    <paceFactor>0.7</paceFactor>
+    <driver>Neighbors</driver>
+    <spreadChancePerDay>0.015</spreadChancePerDay>
+    <wealthFactor>0.9</wealthFactor>
+  </WorldDivine.WorldEventDef>
+
+  <WorldDivine.WorldEventDef>
+    <defName>TM_WD_ArcaneRenaissance</defName>
+    <label>arcane breakthrough</label>
+    <description>A sudden leap in arcane theory pushes this faction closer to the next age.</description>
+    <letterText>{0} achieves an arcane breakthrough, accelerating its path to the next age.</letterText>
+    <good>true</good>
+    <commonality>0.5</commonality>
+    <instantProgress>0.25</instantProgress>
+    <driver>Allies</driver>
+  </WorldDivine.WorldEventDef>
+
+  <!-- ==================== Secret Bases ==================== -->
+  <WorldDivine.SecretBaseDef>
+    <defName>TM_WD_MageRuins</defName>
+    <label>arcane ruins</label>
+    <description>A weathered tower hiding Raw Magicyte, Wood of Knowledge and a forgotten class tome behind hostile guards.</description>
+    <parts>
+      <li>ItemStash</li>
+      <li>Outpost</li>
+    </parts>
+    <weight>0.85</weight>
+    <enemies>true</enemies>
+    <reward>700~1300</reward>
+    <research>0.25</research>
+  </WorldDivine.SecretBaseDef>
+
+  <WorldDivine.SecretBaseDef>
+    <defName>TM_WD_LeylineVault</defName>
+    <label>leyline vault</label>
+    <description>A sealed vault above a leyline nexus holding pure mana crystals, magicyte, Wood of Knowledge and a class tome.</description>
+    <parts>
+      <li>ItemStash</li>
+      <li>SleepingMechanoids</li>
+    </parts>
+    <weight>0.55</weight>
+    <enemies>true</enemies>
+    <minEra>Medieval</minEra>
+    <reward>1200~2000</reward>
+    <threat>1.0</threat>
+    <research>0.30</research>
+  </WorldDivine.SecretBaseDef>
+
+  <WorldDivine.SecretBaseDef>
+    <defName>TM_WD_DarkCovenCamp</defName>
+    <label>dark coven enclave</label>
+    <description>An isolated coven holding a captive, necrotic mana crystals and stolen arcane stores.</description>
+    <parts>
+      <li>PrisonerWillingToJoin</li>
+      <li>Outpost</li>
+    </parts>
+    <weight>0.65</weight>
+    <enemies>true</enemies>
+    <threat>0.9</threat>
+  </WorldDivine.SecretBaseDef>
+</Defs>

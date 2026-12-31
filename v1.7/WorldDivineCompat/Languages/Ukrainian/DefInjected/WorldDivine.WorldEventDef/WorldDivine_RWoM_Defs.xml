@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>розквіт ефіру</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>Насичений Ефір огортає світ, заспокоюючи серця й прискорюючи прогрес.</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>Над планетою проноситься розквіт Ефіру. Лей-лінії тихо гудуть, несучи спокій, достаток і швидкий прогрес усім народам.</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>Розквіт ефіру згасає.</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>буря мани</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>Нестабільні сплески Ефіру заважають торгівлі й розвитку та можуть поширитися на сусідів.</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>На {0} обрушилася буря мани. Дикі потоки сіють заворушення й сповільнюють розвиток, а невдовзі можуть зачепити й сусідів.</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>арканний прорив</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>Раптовий стрибок у магічній теорії наближає фракцію до наступної епохи.</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0} здійснює арканний прорив і стрімко наближається до наступної епохи.</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>

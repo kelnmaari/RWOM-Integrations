@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_MagicyteMine.label>cantera de magicita</TM_WD_MagicyteMine.label>
+  <TM_WD_MagicyteMine.description>Excavadores arcanos extraen vetas cristalinas de la roca y envían magicita en bruto a tu colonia cada mes.</TM_WD_MagicyteMine.description>
+  <TM_WD_KnowledgeGrove.label>arboleda del conocimiento</TM_WD_KnowledgeGrove.label>
+  <TM_WD_KnowledgeGrove.description>Un santuario cuidado de Árboles del Conocimiento. Envía madera del conocimiento a tu colonia cada mes.</TM_WD_KnowledgeGrove.description>
+  <TM_WD_ArcaneSanctum.label>santuario arcano</TM_WD_ArcaneSanctum.label>
+  <TM_WD_ArcaneSanctum.description>Un templo rúnico que calma a la población, refuerza las defensas, acelera la investigación y da a los reclutas locales un 25% de probabilidad de despertar una clase RWoM.</TM_WD_ArcaneSanctum.description>
+  <TM_WD_MageTower.label>torre de magos</TM_WD_MageTower.label>
+  <TM_WD_MageTower.description>Una ciudadela arcana que entrena magos de batalla y campeones. Mejora la guarnición, visión, investigación, reclutamiento del reino (+10%) y da un 45% de probabilidad de despertar una clase RWoM (al menos 1 por renovación).</TM_WD_MageTower.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WD_AetherBloom.label>以太盛放</TM_WD_AetherBloom.label>
+  <TM_WD_AetherBloom.description>丰盈的以太席卷全球，抚慰人心并加速文明进步。</TM_WD_AetherBloom.description>
+  <TM_WD_AetherBloom.letterText>以太盛放席卷了整个星球。魔脉轻声共鸣，为各族带来安宁、繁荣与更快的发现。</TM_WD_AetherBloom.letterText>
+  <TM_WD_AetherBloom.endText>以太盛放已然消退。</TM_WD_AetherBloom.endText>
+  <TM_WD_ManaStorm.label>魔力风暴</TM_WD_ManaStorm.label>
+  <TM_WD_ManaStorm.description>不稳定的以太涌动扰乱贸易与发展，并可能波及邻国。</TM_WD_ManaStorm.description>
+  <TM_WD_ManaStorm.letterText>一场魔力风暴席卷了{0}。狂野的奥术电流引发骚动并拖慢发展，邻近地区很快也可能受影响。</TM_WD_ManaStorm.letterText>
+  <TM_WD_ArcaneRenaissance.label>奥术突破</TM_WD_ArcaneRenaissance.label>
+  <TM_WD_ArcaneRenaissance.description>奥术理论的飞跃使该派系更接近下一个时代。</TM_WD_ArcaneRenaissance.description>
+  <TM_WD_ArcaneRenaissance.letterText>{0}取得了奥术突破，加速迈向下一个时代。</TM_WD_ArcaneRenaissance.letterText>
+</LanguageData>
