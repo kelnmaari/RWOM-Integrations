@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Undead Xenotypes 1.7: innate RWoM arcane resistance for Lich and Death Knight genes -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/GeneDef[defName="OKX_Lich"]/statOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/GeneDef[defName="OKX_Lich"]/statOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/GeneDef[defName="OKX_Lich"]/statOffsets</xpath>
+        <value><TM_ArcaneResistance>0.20</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/GeneDef[defName="OKX_Lich"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/GeneDef[defName="OKX_Lich"]</xpath>
+        <value><statOffsets><TM_ArcaneResistance>0.20</TM_ArcaneResistance></statOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/GeneDef[defName="OKX_DeathKnight"]/statOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/GeneDef[defName="OKX_DeathKnight"]/statOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/GeneDef[defName="OKX_DeathKnight"]/statOffsets</xpath>
+        <value><TM_ArcaneResistance>0.15</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/GeneDef[defName="OKX_DeathKnight"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/GeneDef[defName="OKX_DeathKnight"]</xpath>
+        <value><statOffsets><TM_ArcaneResistance>0.15</TM_ArcaneResistance></statOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Undead Core 1.7: arcane/harmony material properties for undead & dusk materials -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_DarkMetal"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_DarkMetal"]/statBases</xpath>
+      <value><TM_StuffPower_ArcaneResistance>0.25</TM_StuffPower_ArcaneResistance></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_DarkMetal"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_DarkMetal"]/statBases</xpath>
+      <value><StuffPower_Armor_Harmony>0.22</StuffPower_Armor_Harmony></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_AncientCloth"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_AncientCloth"]/statBases</xpath>
+      <value><TM_StuffPower_ArcaneResistance>0.28</TM_StuffPower_ArcaneResistance></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_AncientCloth"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_AncientCloth"]/statBases</xpath>
+      <value><StuffPower_Armor_Harmony>0.16</StuffPower_Armor_Harmony></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_Bones"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_Bones"]/statBases</xpath>
+      <value><TM_StuffPower_ArcaneResistance>0.12</TM_StuffPower_ArcaneResistance></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_Bones"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_Bones"]/statBases</xpath>
+      <value><StuffPower_Armor_Harmony>0.10</StuffPower_Armor_Harmony></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_RotHide"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_RotHide"]/statBases</xpath>
+      <value><TM_StuffPower_ArcaneResistance>0.10</TM_StuffPower_ArcaneResistance></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_RotHide"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="OKU_RotHide"]/statBases</xpath>
+      <value><StuffPower_Armor_Harmony>0.08</StuffPower_Armor_Harmony></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases</xpath>
+        <value><TM_StuffPower_ArcaneResistance>0.22</TM_StuffPower_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKD_Weave"]/statBases</xpath>
+        <value><StuffPower_Armor_Harmony>0.14</StuffPower_Armor_Harmony></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases/TM_StuffPower_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases</xpath>
+        <value><TM_StuffPower_ArcaneResistance>0.14</TM_StuffPower_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases/StuffPower_Armor_Harmony</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKD_SpiderHide"]/statBases</xpath>
+        <value><StuffPower_Armor_Harmony>0.12</StuffPower_Armor_Harmony></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <!-- Necrotic Staff: arcane resistance -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKU_NecroStaff"]/equippedStatOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKU_NecroStaff"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKU_NecroStaff"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.10</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKU_NecroStaff"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKU_NecroStaff"]</xpath>
+        <value><equippedStatOffsets><TM_ArcaneResistance>0.10</TM_ArcaneResistance></equippedStatOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+</Patch>

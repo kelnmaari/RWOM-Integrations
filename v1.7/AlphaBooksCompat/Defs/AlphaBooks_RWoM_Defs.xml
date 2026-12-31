@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GenStepDef>
+    <defName>TM_AlphaBooks_RuinedLibraryLoot</defName>
+    <linkWithSite>ABooks_RuinedLibrary</linkWithSite>
+    <order>460</order>
+    <genStep Class="TorannMagic.AlphaBooks.GenStep_RWoMLibraryLoot" />
+  </GenStepDef>
+</Defs>

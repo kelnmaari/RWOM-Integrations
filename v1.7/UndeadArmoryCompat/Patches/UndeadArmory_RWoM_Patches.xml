@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Undead Armory 1.7: Ainz Ooal Gown set (arcane caster bonuses + alignment/arcane defenses) -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.35</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.25</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/comps/li[@Class="TorannMagic.Enchantment.CompProperties_EnchantedItem"]</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]/comps</xpath>
+        <value>
+          <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+            <hasEnchantment>true</hasEnchantment>
+            <maxMP>0.20</maxMP><maxMPTier>Major</maxMPTier>
+            <mpRegenRate>0.15</mpRegenRate><mpRegenRateTier>Standard</mpRegenRateTier>
+            <coolDown>-0.10</coolDown><coolDownTier>Standard</coolDownTier>
+            <arcaneRes>0.15</arcaneRes><arcaneResTier>Standard</arcaneResTier>
+          </li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Okagrim_AinzArmor"]</xpath>
+          <value>
+            <comps>
+              <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+                <hasEnchantment>true</hasEnchantment>
+                <maxMP>0.20</maxMP><maxMPTier>Major</maxMPTier>
+                <mpRegenRate>0.15</mpRegenRate><mpRegenRateTier>Standard</mpRegenRateTier>
+                <coolDown>-0.10</coolDown><coolDownTier>Standard</coolDownTier>
+                <arcaneRes>0.15</arcaneRes><arcaneResTier>Standard</arcaneResTier>
+              </li>
+            </comps>
+          </value>
+        </match>
+      </nomatch>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.25</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.15</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/comps/li[@Class="TorannMagic.Enchantment.CompProperties_EnchantedItem"]</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]/comps</xpath>
+        <value>
+          <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+            <hasEnchantment>true</hasEnchantment>
+            <mpCost>-0.10</mpCost><mpCostTier>Standard</mpCostTier>
+            <xpGain>0.10</xpGain><xpGainTier>Minor</xpGainTier>
+          </li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Okagrim_AinzHelmet"]</xpath>
+          <value>
+            <comps>
+              <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+                <hasEnchantment>true</hasEnchantment>
+                <mpCost>-0.10</mpCost><mpCostTier>Standard</mpCostTier>
+                <xpGain>0.10</xpGain><xpGainTier>Minor</xpGainTier>
+              </li>
+            </comps>
+          </value>
+        </match>
+      </nomatch>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/equippedStatOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.15</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]</xpath>
+        <value><equippedStatOffsets><TM_ArcaneResistance>0.15</TM_ArcaneResistance></equippedStatOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/comps/li[@Class="TorannMagic.Enchantment.CompProperties_EnchantedItem"]</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]/comps</xpath>
+        <value>
+          <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+            <hasEnchantment>true</hasEnchantment>
+            <arcaneDmg>0.20</arcaneDmg><arcaneDmgTier>Major</arcaneDmgTier>
+            <mpRegenRate>0.20</mpRegenRate><mpRegenRateTier>Major</mpRegenRateTier>
+          </li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Okagrim_AinzScepter"]</xpath>
+          <value>
+            <comps>
+              <li Class="TorannMagic.Enchantment.CompProperties_EnchantedItem">
+                <hasEnchantment>true</hasEnchantment>
+                <arcaneDmg>0.20</arcaneDmg><arcaneDmgTier>Major</arcaneDmgTier>
+                <mpRegenRate>0.20</mpRegenRate><mpRegenRateTier>Major</mpRegenRateTier>
+              </li>
+            </comps>
+          </value>
+        </match>
+      </nomatch>
+    </nomatch>
+  </Operation>
+
+  <!-- Lich King set -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.38</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKArmor"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.22</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.25</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKHelm"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.15</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Okagrim_LKSword"]/equippedStatOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKSword"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKSword"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.12</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Okagrim_LKSword"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Okagrim_LKSword"]</xpath>
+        <value><equippedStatOffsets><TM_ArcaneResistance>0.12</TM_ArcaneResistance></equippedStatOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <!-- DuskKit Death Knight set (optional when Duskwood is also loaded) -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.28</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKArmor"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.18</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.18</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKHelm"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.10</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKShield"]/statBases/ArmorRating_Alignment</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKShield"]/statBases</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKShield"]/statBases</xpath>
+        <value><ArmorRating_Alignment>0.20</ArmorRating_Alignment></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKShield"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKShield"]/equippedStatOffsets</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKShield"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.12</TM_ArcaneResistance></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="OKA_DKSword"]/equippedStatOffsets</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKSword"]/equippedStatOffsets/TM_ArcaneResistance</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKSword"]/equippedStatOffsets</xpath>
+        <value><TM_ArcaneResistance>0.08</TM_ArcaneResistance></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="OKA_DKSword"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OKA_DKSword"]</xpath>
+        <value><equippedStatOffsets><TM_ArcaneResistance>0.08</TM_ArcaneResistance></equippedStatOffsets></value>
+      </match>
+    </nomatch>
+  </Operation>
+</Patch>

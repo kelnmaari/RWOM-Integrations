@@ -33,5 +33,9 @@
     <li IfModActive="cruesoe.ascension">v1.7/AscensionCompat</li>
     <li IfModActive="cruesoe.research.organized">v1.7/ResearchOrganizedCompat</li>
     <li IfModActive="WorldDivine.Core">v1.7/WorldDivineCompat</li>
+    <li IfModActive="sarg.alphabooks">v1.7/AlphaBooksCompat</li>
+    <li IfModActive="okagrim.undead.1.7">v1.7/UndeadCoreCompat</li>
+    <li IfModActive="okagrim.undeadxenotypes.1.7">v1.7/UndeadXenotypesCompat</li>
+    <li IfModActive="Okagrim.UndeadLegendaryArmory.1.7">v1.7/UndeadArmoryCompat</li>
   </v1.7>
 </loadFolders>
