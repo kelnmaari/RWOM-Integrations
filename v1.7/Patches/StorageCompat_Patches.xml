@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ==================== 1. Adaptive Storage Framework (3033901359) ==================== -->
+  <!-- Adds ASF's Contents & Group ITabs to Aether Vaults when both ASF and RWoM: Aether Storage are loaded. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Adaptive Storage Framework</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[starts-with(defName,'TM_AS_Vault_') and inspectorTabs]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[starts-with(defName,'TM_AS_Vault_') and not(inspectorTabs/li='AdaptiveStorage.ContentsITab')]/inspectorTabs</xpath>
+        <value>
+          <li>AdaptiveStorage.ContentsITab</li>
+          <li>AdaptiveStorage.GroupContentsITab</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+  <!-- ==================== 2. LWM's Deep Storage (3532608331 / 1617282896) ==================== -->
+  <!-- Registers Deep Storage Properties on Aether Vaults so LWM settings/filters recognize them cleanly. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>LWM's Deep Storage</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName='TM_AS_Vault_32' and comps and not(comps/li[@Class='LWM.DeepStorage.Properties'])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName='TM_AS_Vault_32']/comps</xpath>
+            <value>
+              <li Class="LWM.DeepStorage.Properties">
+                <maxNumberStacks>32</maxNumberStacks>
+                <minNumberStacks>1</minNumberStacks>
+                <timeStoringTakes>0</timeStoringTakes>
+              </li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName='TM_AS_Vault_64' and comps and not(comps/li[@Class='LWM.DeepStorage.Properties'])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName='TM_AS_Vault_64']/comps</xpath>
+            <value>
+              <li Class="LWM.DeepStorage.Properties">
+                <maxNumberStacks>64</maxNumberStacks>
+                <minNumberStacks>1</minNumberStacks>
+                <timeStoringTakes>0</timeStoringTakes>
+              </li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName='TM_AS_Vault_128' and comps and not(comps/li[@Class='LWM.DeepStorage.Properties'])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName='TM_AS_Vault_128']/comps</xpath>
+            <value>
+              <li Class="LWM.DeepStorage.Properties">
+                <maxNumberStacks>128</maxNumberStacks>
+                <minNumberStacks>1</minNumberStacks>
+                <timeStoringTakes>0</timeStoringTakes>
+              </li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName='TM_AS_Vault_256' and comps and not(comps/li[@Class='LWM.DeepStorage.Properties'])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName='TM_AS_Vault_256']/comps</xpath>
+            <value>
+              <li Class="LWM.DeepStorage.Properties">
+                <maxNumberStacks>256</maxNumberStacks>
+                <minNumberStacks>1</minNumberStacks>
+                <timeStoringTakes>0</timeStoringTakes>
+              </li>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName='TM_AS_Vault_512' and comps and not(comps/li[@Class='LWM.DeepStorage.Properties'])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName='TM_AS_Vault_512']/comps</xpath>
+            <value>
+              <li Class="LWM.DeepStorage.Properties">
+                <maxNumberStacks>512</maxNumberStacks>
+                <minNumberStacks>1</minNumberStacks>
+                <timeStoringTakes>0</timeStoringTakes>
+              </li>
+            </value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- ==================== 3. Storage Group Tag Harmony for Popular ASF Packs ==================== -->
+  <!-- Keeps Neat Storage, Reel's Expanded Storage, Gravship Storage, Adaptive Simple/Primitive Storage,
+       and VFE ASF Pack smoothly grouped alongside Aether Vaults when copying storage settings. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[sbz] Neat Storage</li>
+      <li>Reel's Expanded Storage</li>
+      <li>[sbz] Gravship Storage</li>
+      <li>Adaptive Simple Storage</li>
+      <li>Adaptive Primitive Storage</li>
+      <li>VFE Pack for Adaptive Storage Framework</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[starts-with(defName,'TM_AS_Vault_') and building/storageGroupTag]</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[starts-with(defName,'TM_AS_Vault_')]/building/storageGroupTag</xpath>
+        <value>
+          <storageGroupTag>Shelf</storageGroupTag>
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+</Patch>

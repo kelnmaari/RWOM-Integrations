@@ -44,6 +44,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(OneWithDeathAdapter), OneWithDeathAdapter.Install);
             TryInstall(nameof(VanillaSkillsExpandedAdapter), () => VanillaSkillsExpandedAdapter.Install(harmony));
             TryInstall(nameof(MicroDesignationsAdapter), () => MicroDesignationsAdapter.Install(harmony));
+            TryInstall(nameof(StorageFrameworkAdapter), () => StorageFrameworkAdapter.Install(harmony));
             TryInstall(nameof(BenchDiagnosticsIntegration), BenchDiagnosticsIntegration.Install);
         }
 
